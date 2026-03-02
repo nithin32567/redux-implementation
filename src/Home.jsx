@@ -1,10 +1,12 @@
 import React from 'react'
 
-const Home = ({products}) => {
+import { useSelector } from 'react-redux'
+const Home = () => {
+    const products = useSelector((state) => state.productReducer.products)
     console.log(products)
-  return (
-    <div>Home</div>
-  )
+    return (
+        <div>Home</div>
+    )
 }
 
 export default Home

@@ -7,10 +7,6 @@ import { setProducts } from './redux/slices/product.slice'
 const App = () => {
   const dispatch = useDispatch()
 
-
-
-
-
   const fetchProducts = async () => {
     try {
 
